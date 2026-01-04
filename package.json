@@ -2,6 +2,9 @@
   "name": "ikoma-deployer",
   "version": "1.0.0",
   "main": "dist/index.js",
+  "bin": {
+    "ikoma-deployer": "dist/src/index.js"
+  },
   "type": "module",
   "scripts": {
     "build": "tsc",

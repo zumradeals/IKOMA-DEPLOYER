@@ -1,3 +1,4 @@
+#!/usr/bin/env node
 import { Command } from 'commander';
 import { Parser } from './modules/parser.js';
 import { Orchestrator } from './modules/orchestrator.js';
