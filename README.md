@@ -7,10 +7,23 @@ Client de déploiement léger pour IKOMA MCP SERVER.
 - **Deploy**: Orchestration des outils MCP V1 pour cloner, configurer Supabase et déployer l'application.
 - **Reporting**: Génération automatique de rapports de release en JSON et Markdown.
 
-## Installation
+## Installation (CLI)
+
+Pour installer la CLI `ikoma-deployer` globalement:
+
 ```bash
+# 1. Installer les dépendances
 npm install
+
+# 2. Compiler le projet
 npm run build
+
+# 3. Lier le binaire globalement
+sudo npm link
+
+# 4. Vérifier l'installation
+which ikoma-deployer
+ikoma-deployer --help
 ```
 
 ## Utilisation
@@ -22,13 +35,16 @@ Le deployer utilise des variables d'environnement pour se connecter au serveur M
 - `MCP_TOKEN`: Token d'authentification
 
 ### Commandes
+
+Une fois installé, utilisez simplement `ikoma-deployer` :
+
 1. **Preflight**
    ```bash
-   node dist/src/index.js preflight --git_url <url> --ref <ref>
+   ikoma-deployer preflight --git_url <url> --ref <ref>
    ```
 2. **Deploy**
    ```bash
-   node dist/src/index.js deploy --git_url <url> --ref <ref>
+   ikoma-deployer deploy --git_url <url> --ref <ref>
    ```
 
 ## Structure du Manifest (`ikoma.release.json`)
