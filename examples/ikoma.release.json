@@ -1,0 +1,13 @@
+{
+  "ikoma": { "contract_version": "1.0" },
+  "app_slug": "demo-app",
+  "git_url": "https://github.com/zumradeals/demo-app.git",
+  "ref": "main",
+  "type": "docker-compose",
+  "service": "web",
+  "port": 3000,
+  "domain": "demo.ikoma.dev",
+  "healthcheck": "/health",
+  "supabase": { "enabled": true, "functions": ["process-order", "send-email"] },
+  "env": { "required": ["DATABASE_URL", "API_KEY"] }
+}
